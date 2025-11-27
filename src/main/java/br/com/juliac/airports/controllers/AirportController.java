@@ -9,6 +9,7 @@ import br.com.juliac.airports.service.AirportService;
 import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RestController;
 
 /**
@@ -32,6 +33,14 @@ public class AirportController {
         List<Airport> result = airportService.findAll();
         return result;
     }
+    
+    @GetMapping("/city/{cityName}")
+    public List<Airport> findByCityIgnoreCase(@PathVariable String cityName) {
+        List<Airport> result = airportService.findByCity(cityName);
+        return result;
+    }
+    
+    
     
     // Fase 2 Ok.
     
