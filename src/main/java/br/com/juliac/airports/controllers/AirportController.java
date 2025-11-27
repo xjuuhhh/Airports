@@ -4,6 +4,7 @@
  */
 package br.com.juliac.airports.controllers;
 
+import br.com.juliac.airports.DTO.AirportMinDTO;
 import br.com.juliac.airports.entities.Airport;
 import br.com.juliac.airports.service.AirportService;
 import java.util.List;
@@ -47,6 +48,17 @@ public class AirportController {
         
     }
     
+    @GetMapping("/country/{countryName}")
+    public ResponseEntity<List<AirportMinDTO>> findByCountryIgnoreCase(@PathVariable String countryName) {
+        List<AirportMinDTO> result = airportService.findByCountry(countryName);
+        
+        if (result.isEmpty()) {
+            return ResponseEntity.notFound().build();
+        } else {
+            return ResponseEntity.ok(result);
+        }
+        
+    }
     
     
     // Fase 2 Ok.
