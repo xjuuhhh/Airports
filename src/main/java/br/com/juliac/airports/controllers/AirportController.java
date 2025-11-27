@@ -32,4 +32,7 @@ public class AirportController {
         List<Airport> result = airportService.findAll();
         return result;
     }
+    
+    // Fase 2 Ok.
+    
 }
