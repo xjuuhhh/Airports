@@ -5,7 +5,9 @@
 package br.com.juliac.airports.service;
 
 import br.com.juliac.airports.DTO.AirportMinDTO;
+import br.com.juliac.airports.DTO.AirportNearMeDTO;
 import br.com.juliac.airports.entities.Airport;
+import br.com.juliac.airports.projections.AirportNearMeProjection;
 import br.com.juliac.airports.repositories.AirportRepository;
 import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -48,5 +50,13 @@ public class AirportService {
         return result;
     }
     
+    public List<AirportNearMeDTO> findNearMe(double latitude, double longitude) {
+        List<AirportNearMeProjection> resultNearAirports = airportRepository.findNearMe(latitude, longitude);
+        
+        List<AirportNearMeDTO> resultDTO = resultNearAirports.stream()
+                .map(x -> new AirportNearMeDTO(x)).toList();
+        
+        return resultDTO;
+    }
     
 }

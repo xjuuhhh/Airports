@@ -1,0 +1,61 @@
+[33mcommit 90ebed8d12a6cb94577581f820e2c2caa7a960d4[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: xjuuhhh <juliasantoscursos05@gmail.com>
+Date:   Thu Nov 27 11:02:59 2025 -0300
+
+    Término da Fase 5
+    –Update interface AirportRepository – Adicionado assinatura de método
+    Airport findByIataCode().
+    -Update classe AirportService -Adicionado método findByIataCodeSearch.
+    -Update classe AirportController – Adicionado endpoint
+    iatacode/{iataCode}.
+
+[33mcommit 3b3ffea111e70ba75a3f04ec7425df97387c8a68[m
+Author: xjuuhhh <juliasantoscursos05@gmail.com>
+Date:   Thu Nov 27 10:47:12 2025 -0300
+
+    Término da Fase 4
+    -Add classe AiportMinDTO
+    -Update interface AirportRepository – Implementado assinatura de
+    método findByCountryIgnoreCase();
+    -Update classe AirportService – Implementado método findByCountry.
+    -Update classe AirportController – Adicionado endpoint
+    /country/{countryName}.
+
+[33mcommit 2159669f9de994ca28e0a334ccbf8f09ac8e1736[m
+Author: xjuuhhh <juliasantoscursos05@gmail.com>
+Date:   Thu Nov 27 09:38:20 2025 -0300
+
+    Término da Fase 3
+    – Implementado endpoint FindByCityIgnoreCase.
+    - Update AirportRepository – Adicionado assinatura de método
+    findByCityIgnoreCase;
+    - Update AirportService – Adicionado método findByCity
+    - Update AirportController – Adicionado endpoint /city/{cityName}
+
+[33mcommit 201f6160b4d483751607a73574bf24cf4c299c28[m
+Author: xjuuhhh <juliasantoscursos05@gmail.com>
+Date:   Thu Nov 27 09:26:06 2025 -0300
+
+    v2.2
+
+[33mcommit 681eb89296fc405f1aef6bad98331a7bcdf4c7e1[m
+Author: xjuuhhh <juliasantoscursos05@gmail.com>
+Date:   Thu Nov 27 08:45:54 2025 -0300
+
+    Adicionado README.md
+
+[33mcommit 373b8adaf7fa9611b711ab008f153a957a650f5b[m
+Author: xjuuhhh <juliasantoscursos05@gmail.com>
+Date:   Thu Nov 27 08:43:35 2025 -0300
+
+    Término da Fase 2
+    Implmentado endpoint Airport
+    Add interface AirportRepository
+    Add classe AirportService
+    Add classe AirportController
+
+[33mcommit a928e609689bc27f1b6e1125e4ca7cf9a04b80d1[m
+Author: xjuuhhh <juliasantoscursos05@gmail.com>
+Date:   Thu Nov 27 08:29:05 2025 -0300
+
+    v1
